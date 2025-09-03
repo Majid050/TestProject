@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Invoice</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fff;
+      color: #333;
+    }
+
+    .invoice-container {
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 30px;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .invoice-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 30px;
+    }
+
+    .logo {
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .invoice-number {
+      font-size: 14px;
+    }
+
+    h1 {
+      font-size: 32px;
+      margin: 0;
+      font-weight: 700;
+    }
+
+    .meta {
+      margin: 20px 0;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .meta div {
+      margin: 10px 0;
+    }
+
+    .meta strong {
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    table thead {
+      background: #f3f3f3;
+    }
+
+    table th, table td {
+      padding: 12px;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+    }
+
+    table th {
+      font-weight: bold;
+    }
+
+    .total-row td {
+      font-weight: bold;
+      border-top: 2px solid #333;
+    }
+
+    .footer {
+      margin-top: 30px;
+    }
+
+    .footer p {
+      margin: 6px 0;
+    }
+
+    /* Responsive design */
+    @media (max-width: 600px) {
+      .invoice-header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .meta {
+        flex-direction: column;
+      }
+      table th, table td {
+        font-size: 14px;
+        padding: 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="invoice-container">
+    <div class="invoice-header">
+      <div class="logo">YOUR LOGO</div>
+      <div class="invoice-number">NO. 000001</div>
+    </div>
+
+    <h1>INVOICE</h1>
+
+    <p><strong>Date:</strong> 02 June, 2030</p>
+
+    <div class="meta">
+      <div>
+        <strong>Billed to:</strong>
+        <p>Studio Shodwe<br>
+        123 Anywhere St., Any City<br>
+        hello@reallygreatsite.com</p>
+      </div>
+      <div>
+        <strong>From:</strong>
+        <p>Olivia Wilson<br>
+        123 Anywhere St., Any City<br>
+        hello@reallygreatsite.com</p>
+      </div>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Quantity</th>
+          <th>Price</th>
+          <th>Amount</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Logo</td>
+          <td>1</td>
+          <td>$500</td>
+          <td>$500</td>
+        </tr>
+        <tr>
+          <td>Banner (2x6m)</td>
+          <td>2</td>
+          <td>$45</td>
+          <td>$90</td>
+        </tr>
+        <tr>
+          <td>Poster (1x2m)</td>
+          <td>3</td>
+          <td>$55</td>
+          <td>$165</td>
+        </tr>
+        <tr class="total-row">
+          <td colspan="3" style="text-align: right;">Total</td>
+          <td>$755</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="footer">
+      <p><strong>Payment method:</strong> Cash</p>
+      <p><strong>Note:</strong> Thank you for choosing us!</p>
+    </div>
+  </div>
+</body>
+</html>
